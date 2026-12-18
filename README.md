@@ -2,7 +2,7 @@
 
 # Hi there, I'm Agnita Paul 👋✨
 
-### 💻 IT Application Developer | Software Developer | Problem Solver 🌸
+### 💻 IT Application Developer | Software Developer 🌸
 
 <p>
   <a href="https://www.linkedin.com/in/agnifiraz/" target="_blank">
@@ -24,40 +24,19 @@
 
 ### 🌷 About Me
 
-* 💼 **IT Application Developer** based in St. Catharines, ON, building reliable applications, desktop software, and internal tools.
-* 🎓 Graduate of **Fanshawe College** — Advanced Diploma in Computer Programming and Analysis *(3.99/4.2 GPA | Dean's Honour Roll)*
-* 👩‍💻 Passionate about clean code, object-oriented design, SQL optimization, and turning real-world requirements into smooth, user-friendly software.
-* 🌶️ **Fun fact:** I love spicy food and have tried some of the hottest chili peppers on the planet! 🥵
+* 💼 **IT Application Developer** in St. Catharines, ON
+* 🎓 **Fanshawe College** — Computer Programming & Analysis *(3.99/4.2 GPA)*
+* 🌶️ **Fun fact:** I love spicy food! 🥵
 * 😄 **Pronouns:** *She/Her*
 
 ---
 
 ### ✨ Experience
 
-#### 🏫 IT Application Developer — Niagara Catholic District School Board
-*Apr 2024 – Present · Permanent, Full-time · St. Catharines, ON*
-* Build and enhance **ASP.NET** web applications, desktop software, internal utilities, and scheduled jobs using **C#** and the **.NET Framework**.
-* Built multiple apps from scratch, including a **Prep and Planning** app, a **Student Achievement Action Plan** app, a **D2L user sync** scheduled job, and automated **T2200 & T1198 tax form** tools.
-* Design, write, and optimize **SQL Server** queries to power reporting, analytics, and troubleshooting across HR, Finance, and Payroll systems.
-* Collaborate with IT and stakeholders through full-cycle planning, QA/production deployment, documentation, and Tier 2 code-level support.
-
-#### 🛡️ Software Developer (Rules) — Cognition+
-*May 2023 – Dec 2023 · Co-op & Part-time · London, ON*
-* Developed and enhanced insurance software solutions for Canadian mutual insurance companies.
-* Wrote, modified, and tested **Java** code in an **Agile** environment, resolving customer-reported defects and contributing to software migration initiatives.
-* Prepared technical specifications and updated documentation to support software quality and migrations.
-
-#### 🚢 Jr. Developer QA — Buckland Customs Brokers Limited
-*Sep 2022 – Dec 2022 · Co-op · St. Thomas, ON*
-* Assisted in building and maintaining software supporting customs brokerage, trade, and freight forwarding operations.
-* Modified, debugged, and tested code using **C#**, **JavaScript**, **ASP.NET**, and **.NET**.
-* Built proof-of-concept features, executed test cases, investigated defects, and shared technical analyses with the team.
-
-#### ☁️ Application Support Technologist — Activa Management Corporation
-*Jan 2022 – Apr 2022 · Co-op · Waterloo, ON*
-* Supported the rollout of **Microsoft Office 365** tools (SharePoint, Teams, Skype, Azure) and assisted with cloud data/document migration.
-* Delivered end-user training and technical support across Windows, Android, and iOS.
-* Updated sitemap code using **HTML**, **CSS**, and **Bootstrap**, and configured non-production administrative settings for releases.
+* 🏫 **IT Application Developer** — Niagara Catholic District School Board *(Apr 2024 – Present)*
+* 🛡️ **Software Developer (Rules)** — Cognition+ *(May 2023 – Dec 2023)*
+* 🚢 **Jr. Developer QA** — Buckland Customs Brokers Limited *(Sep 2022 – Dec 2022)*
+* ☁️ **Application Support Technologist** — Activa Management Corporation *(Jan 2022 – Apr 2022)*
 
 ---
 
@@ -65,7 +44,6 @@
 
 <div align="center">
 
-**Languages & Frameworks**  
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
@@ -78,7 +56,6 @@
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
-**Data, Cloud & Tools**  
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
@@ -96,8 +73,6 @@
 
 <div align="center">
 
-Always happy to chat about software development, web technologies, databases, or new ideas!
-
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/agnifiraz/)** · **[Explore my repositories](https://github.com/agnifiraz)** · **[Say hello via Email](mailto:agnifiraz@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/agnifiraz/)** · **[Repositories](https://github.com/agnifiraz)** · **[Email](mailto:agnifiraz@gmail.com)**
 
 </div>
