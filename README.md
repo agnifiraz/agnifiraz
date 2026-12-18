@@ -24,7 +24,7 @@
 
 ### 🌷 About Me
 
-* 💼 **IT Application Developer** based in St. Catharines, ON, building reliable web applications, desktop software, and internal tools.
+* 💼 **IT Application Developer** based in St. Catharines, ON, building reliable applications, desktop software, and internal tools.
 * 🎓 Graduate of **Fanshawe College** — Advanced Diploma in Computer Programming and Analysis *(3.99/4.2 GPA | Dean's Honour Roll)*
 * 👩‍💻 Passionate about clean code, object-oriented design, SQL optimization, and turning real-world requirements into smooth, user-friendly software.
 * 🌶️ **Fun fact:** I love spicy food and have tried some of the hottest chili peppers on the planet! 🥵
