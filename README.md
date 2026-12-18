@@ -2,7 +2,7 @@
 
 # Hi there, I'm Agnita Paul 👋✨
 
-### 💻 IT Application Developer | Web & Software Developer | Problem Solver 🌸
+### 💻 IT Application Developer | Software Developer | Problem Solver 🌸
 
 <p>
   <a href="https://www.linkedin.com/in/agnifiraz/" target="_blank">
